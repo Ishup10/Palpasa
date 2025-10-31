@@ -1,33 +1,23 @@
-import React from 'react';
+import React from "react";
 import hero from "../../assets/home/hero/hero.webp";
-import Hero from '../../components/ui/Hero';
-import ContactForm from './ContactForm';
+import Hero from "../../components/ui/Hero";
+import ContactForm from "./ContactForm";
 
 const Contact = () => {
   return (
     <>
-      {/* ✅ Hero Section — Fix background image on mobile */}
-      <Hero 
-        bgImage={hero} 
-        title="Contact Us" 
-        subtitle="Got a Question?" 
+      <Hero
+        bgImage={hero}
+        title="Contact Us"
+        subtitle="Got a Question?"
         className="bg-cover bg-center bg-no-repeat overflow-hidden"
       />
-
-      {/* ✅ Responsive Contact Section */}
       <div className="w-full  flex flex-col  md:flex-row  mt-0 md:mt-20 overflow-hidden">
-        
-        {/* 🧾 Left Section – Form */}
         <div className="flex-1 bg-white py-12 md:py-16 px-[3%] md:px-[7%] flex flex-col justify-center ">
           <ContactForm />
         </div>
-
-        {/* 🗺️ Right Section – Map */}
         <div className="flex-1  relative overflow-hidden   flex justify-center items-center">
-          {/* ✅ Background split (green part) */}
           <div className="absolute right-0 bg-[#355E3B]  lg:w-[55%] xl:w-[65%] h-full hidden md:block " />
-
-          {/* ✅ Map container */}
           <div className="w-[90%]  md:absolute md:left-0 z-10 h-[300px] md:min-h-[600px] md:w-[400px]">
             <iframe
               title="Palpasa Cafe Map"

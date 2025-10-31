@@ -12,10 +12,7 @@ const Hero = ({ bgImage, title, subtitle, className, overlay }) => {
       )}
       style={{ backgroundImage: `url(${bgImage})` }}
     >
-      {/* 🔲 Optional Overlay */}
       {overlay && <div className="absolute inset-0 bg-[#393E4680]" />}
-
-      {/* ✨ Text Content */}
       <div className="relative z-10 text-center px-4">
         <h1
           className={clsx(
@@ -25,7 +22,6 @@ const Hero = ({ bgImage, title, subtitle, className, overlay }) => {
         >
           {title}
         </h1>
-
         {subtitle && (
           <p
             className={clsx(
@@ -41,7 +37,6 @@ const Hero = ({ bgImage, title, subtitle, className, overlay }) => {
   );
 };
 
-// ✅ PropTypes Validation
 Hero.propTypes = {
   bgImage: PropTypes.string.isRequired,
   title: PropTypes.string.isRequired,
@@ -50,7 +45,6 @@ Hero.propTypes = {
   overlay: PropTypes.bool,
 };
 
-// ✅ Default Props
 Hero.defaultProps = {
   subtitle: "",
   className: "",

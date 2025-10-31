@@ -4,10 +4,8 @@ import logo from "../../assets/icons/logo.png";
 const Footer = () => {
   return (
     <footer className="bg-white px-[3%] md:px-[7%] text-gray-700 mt-20 ">
-      {/* Top Section */}
       <div className="w-full  mb-6  flex flex-col md:flex-row justify-between  ">
         <div className=" w-full  md:max-w-[55%]   py-8  grid grid-cols-3 gap-6">
-          {/* Product */}
           <div>
             <h3 className="font-bold text-[#0A142F] mb-3 ">Product</h3>
             <ul className="space-y-2 text-sm">
@@ -25,8 +23,6 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-
-          {/* Explore */}
           <div>
             <h3 className="font-bold text-[#0A142F] mb-3">Explore</h3>
             <ul className="space-y-2 text-sm">
@@ -38,8 +34,6 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-
-          {/* Cafe */}
           <div>
             <h3 className="font-bold text-[#0A142F] mb-3">Cafe</h3>
             <ul className="space-y-2 text-sm">
@@ -54,8 +48,6 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-
-          {/* Contact Us */}
         </div>
         <div className="bg-[#203C860D] p-5 w-full md:max-w-[40%]    rounded-lg    ">
           <h3 className="font-bold text-[#0A142F] mb-3">Contact Us</h3>
@@ -69,7 +61,6 @@ const Footer = () => {
               type="button"
               className="flex items-center justify-center w-[71px] h-[50px] p-0"
             >
-              {/* Custom SVG */}
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="71"
@@ -96,19 +87,11 @@ const Footer = () => {
           </div>
         </div>
       </div>
-
-      {/* Divider */}
       <hr className="border-gray-200" />
-
-      {/* Bottom Section */}
       <div className="max-w-6xl mx-auto px-6 py-6 flex  flex-row items-center justify-between">
-        {/* Logo */}
         <div className="flex items-center gap-2 mb-4 sm:mb-0">
           <img src={logo} alt="Logo" className="w-auto h-10 object-cover" />
-          
         </div>
-
-        {/* Social icons */}
         <div className="flex space-x-4">
           <a href="#" className="text-gray-500 hover:text-blue-600">
             <Facebook className="w-5 h-5" />

@@ -6,18 +6,18 @@ import PageTransition from "../../components/common/PageTransition";
 import PromoSection from "../../components/ui/PromoSection";
 import menu from "../../assets/menu/menu.webp";
 import menu1 from "../../assets/menu/menu1.webp";
-import hero from "../../assets/home/hero/hero.webp"
+import hero from "../../assets/home/hero/hero.webp";
 
 const Menu = () => {
   return (
     <>
       <PageTransition>
         <Hero
-      bgImage={hero}
-      title="Menu"
-      subtitle="Taste of Elegance"
-      className="text-center"
-    />
+          bgImage={hero}
+          title="Menu"
+          subtitle="Taste of Elegance"
+          className="text-center"
+        />
         {menuSections.map((section) => (
           <MenuSection
             key={section.id}
@@ -27,8 +27,8 @@ const Menu = () => {
           />
         ))}
         <PromoSection
-          bgImage={menu} // background image
-          sideImage={menu1} // left or right image
+          bgImage={menu}
+          sideImage={menu1}
           title="Reserve Your Table Today"
           desc="Skip the wait and save your favorite seat! Book a table at Palpasa Café, where vibrant flavors, smooth brews, and good vibes are always on the menu."
           buttonText="Reservation"

@@ -88,7 +88,6 @@ const About2 = () => {
       <h2 className="font-['Yeseva_One'] text-[#355E3B] font-normal text-4xl sm:text-5xl md:text-6xl leading-[1.3] text-center text-primary mb-10 md:mb-14 xl:mb-20 ">
         Why Choose Us?
       </h2>
-
       <div className="flex  flex-col md:flex-row  gap-6 w-full flex-wrap xl:flex-nowrap">
         {features.map((item, index) => (
           <React.Fragment key={index}>
@@ -106,7 +105,6 @@ const About2 = () => {
                 </p>
               </div>
             </div>
-
             {index < features.length - 1 && (
               <div className="hidden lg:flex justify-center items-center ">
                 <svg

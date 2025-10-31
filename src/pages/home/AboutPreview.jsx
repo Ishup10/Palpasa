@@ -111,14 +111,10 @@ const AboutPreview = () => {
       <div className="flex  flex-col md:flex-row  gap-6 w-full flex-wrap xl:flex-nowrap">
         {features.map((item, index) => (
           <React.Fragment key={index}>
-            {/* === Feature Item === */}
             <div className="flex  items-center xl:w-full gap-4">
-              {/* Circle Icon */}
               <div className="w-20 h-20 rounded-full bg-[#F5E9D4] flex items-center justify-center flex-shrink-0">
                 {item.svg}
               </div>
-
-              {/* Text */}
               <div>
                 <h2 className="md:text-sm xl:text-xl font-bold text-[#2f2f2f] mb-1">
                   {item.title}
@@ -128,8 +124,6 @@ const AboutPreview = () => {
                 </p>
               </div>
             </div>
-
-            {/* === Vertical Divider BETWEEN Items === */}
             {index < features.length - 1 && (
               <div className="hidden lg:flex justify-center items-center ">
                 <svg
@@ -153,37 +147,27 @@ const AboutPreview = () => {
         ))}
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2  items-center mt-20">
-        {/* === Left Column === */}
         <div className="flex flex-col items-start gap-10 md:gap-20 ">
-          {/* Image */}
           <img
             src={aboutImg}
             alt="About"
             className="w-full h-[250px]  md:h-[400px]  object-cover mb-6"
           />
-
-          {/* Title */}
           <div className="w-full md:max-w-[300px] lg:max-w-[400px] xl:max-w-[420px] font-[Sofia_pro] space-y-6  ">
             <h2 className="  text-2xl md:text-3xl lg:text-4xl font-secondary font-normal text-[#355E3B] ">
               Our Cafe
             </h2>
-
-            {/* Description */}
             <p className="text-base md:text-lg lg:text-[18px] font-normal text-[#2F2F2F] mb-10    ">
               Immerse yourself in the warm embrace of our indoor oasis, savor
               al-fresco moments on our charming outdoor terrace, or unwind at
               the stylish bar where crafted libations await. Discover a trifecta
               of atmospheres that elevate your dining journey
             </p>
-
-            {/* Button */}
             <Button variant="outline" size="md" className="mb-20 md:mb-0">
               Discover our location
             </Button>
           </div>
         </div>
-
-        {/* === Right Column === */}
         <div className="w-full h-full ">
           <img
             src={roomImg}
@@ -220,24 +204,18 @@ const AboutPreview = () => {
             key={index}
             className="relative w-full h-[380px] rounded-2xl overflow-hidden shadow-lg group"
           >
-            {/* Background Image */}
             <img
               src={food.img}
               alt={food.name}
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 "
             />
-
-            {/* Overlay */}
             <div
               className="absolute inset-0  transition-all duration-500 t"
               style={{
                 background:
                   "linear-gradient(180deg, rgba(18,18,18,0.0001) 0%, #121212 100%)",
-                
               }}
             ></div>
-
-            {/* Text Content */}
             <div className="absolute bottom-0 p-6 text-white z-10">
               <h3 className="font-[Sofia_Pro] font-normal text-[#ffffff] md:text-xl xl:text-2xl leading-[100%] mb-2">
                 {food.name}

@@ -7,7 +7,7 @@ import clx from "classnames";
 const PromoSection = ({
   bgImage,
   sideImage,
-  logo, // 🆕 logo prop
+  logo,
   title,
   desc,
   buttonText,
@@ -21,8 +21,7 @@ const PromoSection = ({
       className="relative bg-cover bg-center bg-no-repeat py-20 md:py-28 text-white"
       style={{ backgroundImage: `url(${bgImage})` }}
     >
-      <div className="absolute inset-0 bg-black/50" /> {/* overlay */}
-
+      <div className="absolute inset-0 bg-black/50" />
       <div
         className={clx(
           "relative z-10 flex flex-col md:flex-row items-center justify-between gap-10 md:gap-20 px-[5%]",
@@ -32,7 +31,6 @@ const PromoSection = ({
           }
         )}
       >
-        {/* === Image (optional) === */}
         {sideImage && (
           <motion.div
             initial={{ opacity: 0, x: reverse ? 100 : -100 }}
@@ -50,8 +48,6 @@ const PromoSection = ({
             />
           </motion.div>
         )}
-
-        {/* === Text / Logo Content === */}
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -62,7 +58,6 @@ const PromoSection = ({
             "text-center md:text-left": !centered,
           })}
         >
-          {/* 🆕 Logo (optional) */}
           {logo && (
             <motion.img
               src={logo}
@@ -74,7 +69,6 @@ const PromoSection = ({
               viewport={{ once: true }}
             />
           )}
-
           <h2
             className={clx(
               "font-secondary text-3xl md:text-4xl font-bold mb-4 leading-tight",
@@ -83,11 +77,9 @@ const PromoSection = ({
           >
             {title}
           </h2>
-
           <p className="text-base md:text-lg mb-6 leading-relaxed max-w-lg mx-auto md:mx-0 text-[#eeeeeed0]">
             {desc}
           </p>
-
           {buttonText && <Button variant="primary">{buttonText}</Button>}
         </motion.div>
       </div>
@@ -98,7 +90,7 @@ const PromoSection = ({
 PromoSection.propTypes = {
   bgImage: PropTypes.string,
   sideImage: PropTypes.string,
-  logo: PropTypes.string, // 🆕 added logo prop type
+  logo: PropTypes.string,
   title: PropTypes.string.isRequired,
   desc: PropTypes.string.isRequired,
   buttonText: PropTypes.string,

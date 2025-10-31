@@ -9,18 +9,16 @@ import HomeHero from "./HomeHero";
 const Home = () => {
   return (
     <>
-    <PageTransition >
-      <HomeHero />
-      <AboutPreview />
-      <PromoSection
-        bgImage={roomImg} 
-        sideImage={roomImg} 
-        title="Book Your Stay with Us"
-        desc="Plan a relaxing escape at Hotel Palpasa. Reserve your room in advance and enjoy thoughtful comforts, serene surroundings, and friendly hospitality."
-        buttonText="Reservation"
-        
-        
-      />
+      <PageTransition>
+        <HomeHero />
+        <AboutPreview />
+        <PromoSection
+          bgImage={roomImg}
+          sideImage={roomImg}
+          title="Book Your Stay with Us"
+          desc="Plan a relaxing escape at Hotel Palpasa. Reserve your room in advance and enjoy thoughtful comforts, serene surroundings, and friendly hospitality."
+          buttonText="Reservation"
+        />
       </PageTransition>
     </>
   );

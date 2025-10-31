@@ -22,9 +22,11 @@ const ContactForm = () => {
 
   return (
     <div className="font-primary ">
-      {/* 🏷️ Heading */}
       <h2 className="font-primary  font-bold text-5xl md:text-6xl leading-none tracking-normal mb-8 text-[#2F2F2F]">
-        Get in <span className="font-primary font-bold text-5xl md:text-6xl leading-none tracking-normal text-[#355E3B]">Touch</span>
+        Get in{" "}
+        <span className="font-primary font-bold text-5xl md:text-6xl leading-none tracking-normal text-[#355E3B]">
+          Touch
+        </span>
       </h2>
       <p className="font-primary font-normal text-sm leading-none tracking-[0.01em] text-[#A6B49E] mb-8 ">
         We’re here to help you plan the perfect stay. Whether you have
@@ -32,8 +34,6 @@ const ContactForm = () => {
         message. Our friendly team will get back to you quickly to ensure
         everything is just right for your visit.
       </p>
-
-      {/* 📬 Form */}
       <form onSubmit={handleSubmit} className="space-y-5">
         <input
           type="text"
@@ -62,7 +62,6 @@ const ContactForm = () => {
           required
           className="w-full border border-gray-300 p-3 rounded-md focus:outline-none focus:border-primary"
         />
-
         <select
           name="source"
           value={formData.source}
@@ -81,10 +80,7 @@ const ContactForm = () => {
           Submit
         </Button>
       </form>
-
-      {/* 📞 Contact Details */}
       <div className="mt-10 flex flex-col md:flex-row justify-between md:items-start gap-6 md:gap-10 text-darkbg">
-        {/* Phone */}
         <div className="flex items-center gap-4">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -102,11 +98,11 @@ const ContactForm = () => {
             <h3 className="font-primary uppercase font-semibold text-[13px] leading-[20px] tracking-[0.02em] text-[#222]">
               Phone
             </h3>
-            <p className="font-montserrat text-[13px] leading-[20px] tracking-[0.02em] text-[#355E3B]">03 5432 1234</p>
+            <p className="font-montserrat text-[13px] leading-[20px] tracking-[0.02em] text-[#355E3B]">
+              03 5432 1234
+            </p>
           </div>
         </div>
-
-        {/* Location */}
         <div className="flex items-center gap-4">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -125,11 +121,11 @@ const ContactForm = () => {
             <h3 className="font-primary uppercase font-semibold text-[13px] leading-[20px] tracking-[0.02em]">
               Location
             </h3>
-            <p className="font-primary font-montserrat text-[13px] font-[600] leading-[20px] tracking-[0.02em] text-[#4C3C2E]">Itahari</p>
+            <p className="font-primary font-montserrat text-[13px] font-[600] leading-[20px] tracking-[0.02em] text-[#4C3C2E]">
+              Itahari
+            </p>
           </div>
         </div>
-
-        {/* Email */}
         <div className="flex items-center gap-4">
           <svg
             xmlns="http://www.w3.org/2000/svg"

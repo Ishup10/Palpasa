@@ -5,7 +5,6 @@ const dummyImages = Array.from({ length: 16 }, (_, i) =>
   `https://picsum.photos/400/300?random=${i + 1}`
 );
 
-
 const categories = {
   Spaces: dummyImages.slice(0, 16),
   Moments: dummyImages.slice(4, 16),
@@ -15,7 +14,6 @@ const categories = {
 
 const GalleryGrid = () => {
   const [activeCategory, setActiveCategory] = useState("Spaces");
-
   return (
     <section className="py-16 px-[5%] md:px-[8%] bg-[#FAF8F5] select-none">
       <div className="flex flex-wrap justify-center gap-4 mb-12">
